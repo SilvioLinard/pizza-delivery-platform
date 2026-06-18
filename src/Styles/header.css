@@ -1,0 +1,60 @@
+.header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+
+}
+
+.title {
+    min-width: 200px;
+}
+.title h1 {
+    margin: 0;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.menu {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.menu button {
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.menu button:hover {
+    color: rgba(42, 158, 224, 0.815);
+}
+
+.pedido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 150px;
+    height: 50px;
+
+    background-color: red;
+    color: white;
+
+    border: 1px solid black;
+    border-radius: 8px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.pedido:hover {
+    transform: scale(1.05);
+} 

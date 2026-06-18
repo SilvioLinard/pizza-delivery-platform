@@ -1,0 +1,97 @@
+
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    min-height: 80vh;
+
+    padding: 0 80px;
+}
+
+
+.heroText {
+    max-width: 600px;
+}
+
+
+.pagetext {
+    font-size: 90px;
+    font-weight: 800;
+
+    line-height: 1.05;
+
+    margin: 0;
+
+    color: black;
+}
+
+
+.pagetextRed {
+    font-size: 90px;
+    font-weight: 800;
+
+    line-height: 1.05;
+
+    margin: 0;
+
+    color: #e50914;
+}
+
+/* SUBTÍTULO */
+
+.heroText p {
+    font-size: 30px;
+
+    color: #333;
+
+    margin-top: 35px;
+}
+
+/* BOTÃO */
+
+.cardapio {
+    margin-top: 40px;
+
+    width: 240px;
+    height: 70px;
+
+    background: transparent;
+
+    border: 2px solid #e50914;
+
+    border-radius: 10px;
+
+    color: #e50914;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.cardapio:hover {
+    background-color: #e50914;
+    color: white;
+}
+
+/* IMAGEM */
+
+.heroImage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logoImg {
+    width: 700px;
+    max-width: 100%;
+
+    transition: 0.3s ease;
+}
+
+.logoImg:hover {
+    transform: scale(1.05);
+}
