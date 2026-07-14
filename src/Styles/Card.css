@@ -1,47 +1,106 @@
-.pizza {
-  width: 200px;
-  border: solid #f84141 1px;
-  border-radius: 3px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.pizzaCard {
 
-  margin-left: 50px;
+    width: 200px;
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    border: 1px solid rgb(245, 12, 12);
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    transition: transform .3s, box-shadow .3s;
 }
 
-.pizza img {
-  width: 200px;
+.pizzaCard:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
-.pizza p {
-  margin-top: 10px;
-  align-items: center;
-  margin: 0;
-  font-size: 18px;
-  font-weight: bold;
+.pizzaCard img {
+
+    width: 100%;
+    height: 180px;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+}
+
+.pizzaCard p {
+
+    flex: 1;
+
+    margin-top: 10px;
+    margin: 15px 10px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    text-align: center;
 }
 
 .cardPedido {
-  margin-top: 10px;
-  margin-left: 85px;
 
-  background: transparent;
+    width: 90%;
 
-  border: 1px solid #f84141;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
-  border-radius: 5px;
+    padding: 10px 0;
+    margin-bottom: 15px;
 
-  color:black;
+    background-color: #fffdfd;
+    color: rgb(245, 12, 12);
 
-  font-size: 18px;
-  font-weight: bold;
-  padding: 5px;
+    border: none;
+    border-radius: 15px;
 
-  cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
 
-  transition: 0.3s;
+    cursor: pointer;
+
+    transition:
+        background-color .3s,
+        transform .2s,
+        box-shadow .3s;
 }
+
 .cardPedido:hover {
-  background-color: #f84141;
-  color: white;
+
+    background-color: #ec1a1a;
+    color: rgb(238, 233, 233);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
+}
+
+.cardPedido:active {
+
+    transform: scale(0.97);
+}
+
+/* Container dos cards */
+
+.menuCards {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+
+    margin-top: 40px;
 }
