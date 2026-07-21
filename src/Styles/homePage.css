@@ -1,4 +1,7 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Ranchers&display=swap');
+
+
 .home {
     display: flex;
     justify-content: space-between;
@@ -86,7 +89,7 @@
 }
 
 .logoImg {
-    width: 700px;
+    width: 900px;
     max-width: 100%;
 
     transition: 0.3s ease;

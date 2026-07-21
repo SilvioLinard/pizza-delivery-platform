@@ -19,8 +19,8 @@ const Header = () => {
                 <button onClick={()=> navigate("/home")} >Início</button>
 
                 <button onClick={()=> navigate("/menu")}>Cardápio</button>
-                <button>Sobre</button>
-                <button>Contato</button>
+                <button onClick={()=> navigate("/sobre")}>Sobre</button>
+                <button >Contato</button>
             </div>
 
             <button className="pedido" >

@@ -31,7 +31,7 @@ const Home = () => {
             <div className="heroImage">
                 <img
                     className="logoImg"
-                    src="https://pizzariarapidita.com.br/wp-content/uploads/2022/10/pizza.png"
+                    src="PizzaHome.png"
                     alt="Pizza"
                 />
             </div>
