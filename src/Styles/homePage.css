@@ -1,100 +1,120 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Ranchers&display=swap');
-
+@import url("https://fonts.googleapis.com/css2?family=Lobster&family=Pacifico&family=Ranchers&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lobster&family=Pacifico&family=Ranchers&family=Story+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lobster&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Ranchers&family=Story+Script&display=swap");
 
 .home {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 
-    min-height: 80vh;
+  min-height: 80vh;
 
-    padding: 0 80px;
+  padding: 0 80px;
 }
-
 
 .heroText {
-    max-width: 600px;
+  max-width: 600px;
 }
-
-
-.pagetext {
-    font-size: 90px;
-    font-weight: 800;
-
-    line-height: 1.05;
-
-    margin: 0;
-
-    color: black;
-}
-
-
-.pagetextRed {
-    font-size: 90px;
-    font-weight: 800;
-
-    line-height: 1.05;
-
-    margin: 0;
-
-    color: #e50914;
-}
-
-/* SUBTÍTULO */
 
 .heroText p {
-    font-size: 30px;
+  font-family: "Lobster", sans-serif;
+  font-weight: normal;
 
-    color: #333;
+  font-size: 25px;
 
-    margin-top: 35px;
+  color: #837d7d;
+
+  margin-top: 20px;
 }
 
-/* BOTÃO */
+.heroText h4 {
+  font-weight: 600;
+  font-size: 17px;
+  color: red;
+  display: flex;
+  align-items: center;
+  margin: auto;
+  gap: 2px;
+}
+
+.textIcon {
+  fill: #e50914;
+  width: 30px;
+  height: 25px;
+}
+
+.pagetext {
+  font-size: 90px;
+  font-weight: 800;
+
+  line-height: 1.05;
+
+  margin: 0;
+
+  color: black;
+}
+
+.pagetextRed {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+
+  font-size: 110px;
+  line-height: 1.05;
+
+  margin: 0;
+
+  color: #e50914;
+}
 
 .cardapio {
-    margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 40px;
 
-    width: 240px;
-    height: 70px;
+  width: 240px;
+  height: 70px;
 
-    background: transparent;
+  background: transparent;
 
-    border: 2px solid #e50914;
+  border: 2px solid #e50914;
 
-    border-radius: 10px;
+  border-radius: 10px;
 
-    color: #e50914;
+  color: #e50914;
 
-    font-size: 22px;
-    font-weight: bold;
+  font-size: 22px;
+  font-weight: bold;
 
-    cursor: pointer;
+  cursor: pointer;
 
-    transition: 0.3s;
+  transition: 0.3s;
 }
 
 .cardapio:hover {
-    background-color: #e50914;
-    color: white;
+  background-color: #e50914;
+  color: white;
 }
 
-/* IMAGEM */
-
 .heroImage {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .logoImg {
-    width: 900px;
-    max-width: 100%;
+  width: 900px;
+  max-width: 100%;
 
-    transition: 0.3s ease;
+  transition: 0.3s ease;
 }
 
 .logoImg:hover {
-    transform: scale(1.05);
+  transform: scale(1.05);
+}
+
+.arrow {
+  width: 30px;
 }

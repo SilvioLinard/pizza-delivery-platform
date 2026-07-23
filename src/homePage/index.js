@@ -1,14 +1,23 @@
 import React from "react";
 import "../Styles/homePage.css";
 import { useNavigate } from "react-router-dom";
+import { ReactComponent as TextIcon } from "../assets/Folha.svg"
+import { ReactComponent as Arrow } from "../assets/arrow.svg"
+
 
 const Home = () => {
-    
-      const navigate = useNavigate();
+
+    const navigate = useNavigate();
     return (
         <section className="home">
 
             <div className="heroText">
+
+                <h4>
+                    <TextIcon className="textIcon" />
+
+                    FEITA COM INGREDIENTES SELECIONADOS
+                </h4>
 
                 <h1 className="pagetext">
                     Simples.
@@ -20,10 +29,13 @@ const Home = () => {
                     Perfeita.
                 </h1>
 
+
                 <p>Do jeitinho que você gosta.</p>
 
-                <button className="cardapio" onClick={()=> navigate("/menu")}>
+                <button className="cardapio" onClick={() => navigate("/menu")}>
                     VER CARDÁPIO
+                  <Arrow className="arrow" />
+
                 </button>
 
             </div>
