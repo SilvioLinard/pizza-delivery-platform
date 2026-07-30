@@ -7,7 +7,7 @@
   justify-content: space-between;
   align-items: center;
 
-  min-height: 80vh;
+  min-height: auto;
 
   padding: 0 80px;
 }
@@ -20,9 +20,9 @@
   font-family: "Lobster", sans-serif;
   font-weight: normal;
 
-  font-size: 25px;
+  font-size: 23px;
 
-  color: #837d7d;
+  color: #948f8f;
 
   margin-top: 20px;
 }
@@ -91,6 +91,7 @@
   cursor: pointer;
 
   transition: 0.3s;
+  
 }
 
 .cardapio:hover {
@@ -107,6 +108,7 @@
 .logoImg {
   width: 900px;
   max-width: 100%;
+  margin: 20px;
 
   transition: 0.3s ease;
 }

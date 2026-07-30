@@ -40,6 +40,7 @@
   }
 
 .menu {
+
   flex: 1;
   display: flex;
   justify-content: center;
@@ -47,14 +48,15 @@
 }
 
 .menu button {
+  font-family: "Lobster Two", sans-serif;
   background: transparent;
   border: none;
-  font-size: 18px;
   padding: 10px 15px;
   cursor: pointer;
-  transition: color 0.3s ease;
-  font-size: 25px;
+  font-size: 30px;
   font-weight: bold;
+  transition: color 0.3s ease, transform 0.3s ease;
+
 }
 
 .menu button:hover {

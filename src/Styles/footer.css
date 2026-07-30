@@ -1,0 +1,141 @@
+footer{
+    width:90%;
+    background:#fff;
+    padding:20px 70px;
+}
+
+.footerContainer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+.footerItem{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+}
+
+.iconCircle{
+
+    width:80px;
+
+    height:80px;
+
+    border:2px solid #E53935;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-shrink:0;
+}
+
+.iconSvg{
+
+    width:42px;
+
+    height:42px;
+
+    fill:#E53935;
+}
+
+.iconPng{
+
+    width:42px;
+
+    height:42px;
+
+    object-fit:contain;
+    
+      filter:
+    invert(20%)
+    sepia(100%)
+    saturate(5000%)
+    hue-rotate(-5deg);
+
+
+}
+
+.footerText{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+}
+
+.footerText h3{
+
+    margin:0;
+
+    font-size:15px;
+
+    font-weight:800;
+
+    line-height:20px;
+
+    color:#202020;
+}
+
+.footerText span{
+
+    margin-top:2px;
+
+    color:#E53935;
+
+    font-size:15px;
+
+    font-weight:800;
+}
+
+.divider{
+
+    width:1px;
+
+    height:75px;
+
+    background:#9c9797;
+}
+
+.footerItem{
+
+    transition:.25s;
+}
+
+.footerItem:hover{
+
+    transform:translateY(-4px);
+}
+
+.iconCircle{
+
+    transition:.3s;
+}
+
+.footerItem:hover .iconCircle{
+
+    background:#E53935;
+}
+
+
+.footerItem:hover .iconSvg{
+
+    fill:white;
+}
+
+.footerItem:hover .iconPng{
+
+ filter: invert(100%);
+}
