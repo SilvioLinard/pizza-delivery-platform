@@ -3,11 +3,13 @@ import "../Styles/homePage.css";
 import { useNavigate } from "react-router-dom";
 import { ReactComponent as TextIcon } from "../assets/Folha.svg"
 import { ReactComponent as Arrow } from "../assets/arrow.svg"
+import Footer from "../footer";
 
 const Home = () => {
 
     const navigate = useNavigate();
     return (
+        <>
         <section className="home">
 
             <div className="heroText">
@@ -47,7 +49,11 @@ const Home = () => {
                 />
             </div>
 
+
         </section>
+
+        <Footer/>
+        </>
        
     );
 };
