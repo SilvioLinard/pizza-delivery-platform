@@ -1,26 +1,30 @@
 import React from "react"
 import '../Styles/About.css'
+import { useNavigate } from "react-router-dom";
 
-const AboutUs = ()=>{
-    return(
 
-       <section className="aboutHero">
-  <img src="about.png "alt="Pizza artesanal" />
+const AboutUs = () => {
+  const navigate = useNavigate();
 
-  <div className="overlay"></div>
+  return (
 
-  <div className="content">
-    <h1>Quem Somos</h1>
+    <section className="aboutHero">
+      <img src="about.png " alt="Pizza artesanal" />
 
-    <p>
-      Há mais de 10 anos preparando pizzas artesanais
-      com ingredientes selecionados e muito carinho.
-    </p>
+      <div className="overlay"></div>
 
-    <button>Conheça nossa história</button>
-  </div>
-</section>
-    )
+      <div className="content">
+        <h1>Quem Somos</h1>
+
+        <p>
+          Há mais de 10 anos preparando pizzas artesanais
+          com ingredientes selecionados e muito carinho.
+        </p>
+
+        <button onClick={() => navigate("/Description")}>Conheça nossa história</button>
+      </div>
+    </section>
+  )
 }
 
 export default AboutUs;
