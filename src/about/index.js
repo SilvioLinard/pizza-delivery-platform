@@ -21,7 +21,7 @@ const AboutUs = () => {
           com ingredientes selecionados e muito carinho.
         </p>
 
-        <button onClick={() => navigate("/Description")}>Conheça nossa história</button>
+        <button onClick={() => navigate("/Description")}>Nossa História</button>
       </div>
     </section>
   )

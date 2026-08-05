@@ -50,3 +50,74 @@
   font-size: 40px;
   padding-top: 50px;
 }
+
+.descriptionTwo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 30px;
+}
+.descriptionTwo img {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 10px;
+}
+
+.descriptionTwo p {
+  font-size: 25px;
+  line-height: 2;
+  font-family: "Lobster Two", sans-serif;
+  font-weight: bold;
+}  
+
+
+.titleTree{
+     text-align: center;
+  font-family: "Lobster", sans-serif;
+  font-size: 40px;
+  padding-top: 50px;
+}
+
+.descriptionTree {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 30px;
+}
+.descriptionTree img {
+  width: 100%;
+  max-width: 560px;
+  border-radius: 10px;
+  margin: 0;
+  
+}
+
+.descriptionTree p {
+  font-size: 25px;
+  line-height: 2;
+  font-family: "Lobster Two", sans-serif;
+  font-weight: bold;
+}
+
+.finalMessage {
+    text-align: center;
+    padding: 100px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.finalMessage h2 {
+    font-size: 2.8rem;
+    color: #b10d0d;
+    margin-bottom: 20px;
+    font-family: "Lobster Two", cursive;
+}
+
+.finalMessage p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #464545;
+    font-weight: bold;
+}

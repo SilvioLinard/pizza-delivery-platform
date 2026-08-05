@@ -1,39 +1,68 @@
-.aboutHero{
-    position: relative;
-    width:100%;
-    height:100vh;
-    overflow:hidden;
+.aboutHero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
 }
 
-.aboutHero img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
+.aboutHero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-.overlay{
-    position:absolute;
-    inset:0;
-    background:rgba(0,0,0,.45);
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
 }
 
-.content{
-    position:absolute;
-    top:50%;
-    left:50%;
-    transform:translate(-50%,-50%);
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 
-    width:60%;
-    text-align:center;
-    color:white;
-    z-index:2;
+  width: 60%;
+  text-align: center;
+  color: white;
+  z-index: 2;
 }
 
-.content h1{
-    font-size:70px;
+.content h1 {
+  font-size: 70px;
 }
 
-.content p{
-    font-size:22px;
-    margin-top:20px;
+.content p {
+  font-family: "Lobster", sans-serif;
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+.aboutHero button {
+  font-family: "Lobster", sans-serif;
+
+  width: 150px;
+  height: 50px;
+
+  background-color: transparent;
+  color: rgb(236, 232, 232);
+
+  border: 2px solid rgb(243, 240, 240);
+  border-radius: 8px;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.aboutHero button:hover {
+  transform: scale(1.05);
+
+  background-color: rgb(194, 189, 189);
+  color: rgb(243, 23, 23);
+  
+  border: 2px solid rgb(0, 0, 0);
+  border-radius: 8px;
 }
