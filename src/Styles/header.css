@@ -43,7 +43,7 @@
 
   flex: 1;
   display: flex;
-  justify-content: center;
+  margin-left: 200px;
   gap: 30px;
 }
 
@@ -53,7 +53,7 @@
   border: none;
   padding: 10px 15px;
   cursor: pointer;
-  font-size: 30px;
+  font-size: 35px;
   font-weight: bold;
   transition: color 0.3s ease, transform 0.3s ease;
 

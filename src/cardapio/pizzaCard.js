@@ -4,26 +4,33 @@ import "../Styles/Card.css";
 const PizzaCard = (props) => {
 
     return (
-
         <div className="pizzaCard">
 
             <img
                 src={props.imagem}
                 alt={props.nome}
-        
             />
 
-            <p>{props.nome}</p>
-            <p>{props.price}</p>
+            <div className="pizzaInfo">
 
-          <button className="cardPedido">
+                <h2>{props.nome}</h2>
+
+                <p className="ingredientes">
+                    {props.ingredientes}
+                </p>
+
+                <p className="price">
+                    {props.price}
+                </p>
+
+            </div>
+
+            <button className="cardPedido">
                 Fazer Pedido
             </button>
 
         </div>
-
     );
-
-}
+};
 
 export default PizzaCard;

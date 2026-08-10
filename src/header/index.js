@@ -28,7 +28,7 @@ const Header = () => {
             </div>
 
             <button className="pedido" >
-                Peça Agora
+                Carrinho
             </button>
         </div>
 
