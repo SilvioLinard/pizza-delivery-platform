@@ -1,22 +1,22 @@
 .pizzaCard {
-  width: 200px;
-  min-height: 360px;
+    width: 220px;
+    min-height: 380px;
 
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 
-  border: 1px solid rgb(245, 12, 12);
+    background-color: #ffffff;
 
-  border-radius: 8px;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
 
-  overflow: hidden;
+    overflow: hidden;
 
-  transition:
-    transform 0.3s,
-    box-shadow 0.3s;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
 }
-
 .pizzaCard:hover {
   transform: translateY(-5px);
 
@@ -25,7 +25,7 @@
 
 .pizzaCard img {
   width: 100%;
-  height: 180px;
+  height: 200px;
 
   object-fit: cover;
   object-position: center;
@@ -33,7 +33,6 @@
   display: block;
 }
 
-/* Informações da pizza */
 
 .pizzaInfo {
   width: 100%;
@@ -46,15 +45,19 @@
 
   padding: 10px;
   box-sizing: border-box;
+
+  flex: 1;
 }
 
-/* Nome da pizza */
 
 .pizzaInfo h2 {
+  width: 100%;
   margin: 5px 0;
 
   font-size: 20px;
   font-weight: bold;
+
+line-height: 1.2;
 
   min-height: 48px;
 
@@ -63,9 +66,10 @@
   justify-content: center;
 }
 
-/* Ingredientes */
 
 .pizzaInfo .ingredientes {
+      width: 100%;
+
   margin: 5px 0;
 
   font-size: 14px;
@@ -78,20 +82,20 @@
   display: flex;
   align-items: flex-start;
   justify-content: center;
+
+  color: #666;
 }
 
-/* Preço */
 
 .pizzaInfo .price {
-  margin: 10px 0;
+  margin: 10px 0 8px;
 
-  font-size: 19px;
+  font-size: 21px;
   font-weight: bold;
 
-  color: rgb(245, 12, 12);
+color: #ec1a1a;
 }
 
-/* Botão */
 
 .cardPedido {
   width: 90%;
@@ -101,15 +105,14 @@
   align-items: center;
 
   padding: 10px 0;
-  margin-bottom: 15px;
-
-  background-color: #fffdfd;
-  color: rgb(245, 12, 12);
+   margin: 0 auto 15px;
+  background-color: #ec1a1a;
+color: white;
 
   border: none;
   border-radius: 15px;
 
-  font-size: 20px;
+  font-size: 17px;
   font-weight: bold;
 
   cursor: pointer;
@@ -121,20 +124,19 @@
 }
 
 .cardPedido:hover {
-  background-color: #ec1a1a;
+    background-color: #c91515;
 
-  color: rgb(238, 233, 233);
+    color: white;
 
-  transform: translateY(-2px);
+    transform: translateY(-2px);
 
-  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
 }
 
 .cardPedido:active {
   transform: scale(0.97);
 }
 
-/* Container dos cards */
 
 .menuCards {
   display: flex;
@@ -148,7 +150,6 @@
   margin-top: 40px;
 }
 
-/* Categorias */
 
 .categorias {
   display: flex;
@@ -163,7 +164,6 @@
   flex-wrap: wrap;
 }
 
-/* Botões das categorias */
 
 .categorias button {
   padding: 10px 25px;

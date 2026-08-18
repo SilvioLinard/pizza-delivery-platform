@@ -26,7 +26,7 @@ const PizzaCard = (props) => {
             </div>
 
             <button className="cardPedido">
-                Fazer Pedido
+                Pedir Agora
             </button>
 
         </div>
