@@ -131,9 +131,8 @@
 
     .heroText {
         width: 55%;
-        margin-left: 20%;
-     
-    }
+
+        }
 
     .heroImage {
       display: none;
@@ -149,7 +148,7 @@
     }
 
     .heroText h4 {
-        font-size: 15px;
+        font-size: 11px;
     }
 
     .heroText p {
