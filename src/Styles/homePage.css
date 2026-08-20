@@ -131,30 +131,33 @@
 
     .heroText {
         width: 55%;
-        margin-left: 5%;
+        margin-left: 30%;
+     
     }
 
     .heroImage {
-        width: 50%;
+      display: none;
+        width: 0%;
     }
 
     .pagetext {
-        font-size: 42px;
+        font-size: 72px;
     }
 
     .pagetextRed {
-        font-size: 50px;
+        font-size: 80px;
     }
 
     .heroText h4 {
-        font-size: 11px;
+        font-size: 15px;
     }
 
     .heroText p {
-        font-size: 16px;
+        font-size: 18px;
     }
 
     .cardapio {
+      display: none;
         width: 170px;
         height: 50px;
         font-size: 16px;
